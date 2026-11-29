@@ -14,7 +14,9 @@ D        | err01 vs new-annot | CE vs human (nats) | CE vs majority | acc vs maj
 100,000  | 0.5683 ± 0.0127    | 1.2533 ± 0.0255    | 1.1853 | 0.456
 387,000  | 0.5638 ± 0.0072    | 1.2320 ± 0.0414    | 1.1463 | 0.467
 
-## Prediction 1 (nothing below floor): HOLDS — now 30/30 runs project-wide
+## Prediction 1 (nothing below floor): HOLDS — now 42/42 runs project-wide
+(15 SNLI hard + 12 SNLI soft + 15 MNLI hard; an earlier version said 30/30,
+which counted only the hard-label runs.)
 min err01 0.5538 > 0.349; min CE 1.1204 > 0.743.
 
 ## THE KEY MNLI RESULT: the plateau is visible, and it sits ABOVE the floor
@@ -59,7 +61,7 @@ floor. Without it, report the gap as an upper bound on mismatch.
 figures/full_sweep_mnli.png — both panels, fits, floors.
 
 ## Project scoreboard after MNLI
-P1 (never below floor): 30/30 across SNLI hard, SNLI soft, MNLI hard.
+P1 (never below floor): 42/42 across SNLI hard (15), SNLI soft (12), MNLI hard (15).
 P2 (soft asymptote in interval): undecided/underpowered (see soft results).
 P3 (hard asymptote above floor): CONFIRMED on both datasets; on MNLI the
    plateau is measured, not extrapolated — the strongest version.
