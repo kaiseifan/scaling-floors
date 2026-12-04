@@ -1,5 +1,14 @@
 # Results — Hard-Label MNLI Sweep (complete, Nov 19 2026)
 
+CORRECTION (Dec 4 2026): the 3-of-5 low-agreement selection applies to BOTH
+ChaosNLI-SNLI and ChaosNLI-MNLI, not to MNLI alone (Nie et al. 2020, data
+collection: items "satisfy the requirement that their majority label agrees
+with only three out of five individual labels" — stated for the SNLI and
+MNLI subsets alike; verified against the paper). Statements below implying
+the selection is MNLI-specific are wrong in that implication. The SNLI-MNLI
+contrast rests on the measured floors (0-1: 0.245 vs 0.349), not on
+construction. No number in this file changes.
+
 Design: BERT-Tiny, D in {1k, 5k, 25k, 100k, 387k}, 3 seeds, hard-label
 training on MNLI, evaluated on ChaosNLI-MNLI (1,599 items, 100 annotations
 each — the deliberately ambiguity-selected subset where only 3/5 original
