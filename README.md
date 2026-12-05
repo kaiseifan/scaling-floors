@@ -48,5 +48,10 @@ across all three datasets.
   in their README)
 - CIFAR-10H: https://github.com/jcpeterson/cifar-10h
 
-Research project, 2026. Pipeline drafted with AI assistance;
-all predictions, design decisions, and this registration are the author's.
+## License
+
+The code and results in this repository are released under the MIT License
+(see `LICENSE`). The ChaosNLI and CIFAR-10H datasets are not redistributed
+here and remain under their own licenses (ChaosNLI: CC BY-NC 4.0).
+
+Research project, 2026.
